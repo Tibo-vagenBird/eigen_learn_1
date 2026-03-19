@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Bazel: Build Debug",
+            "type": "shell",
+            "command": "D:/Bazelisk/bazelisk.exe",
+            "args": ["build", "--config=dbg", "//..."],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Bazel: Build Release",
+            "type": "shell",
+            "command": "D:/Bazelisk/bazelisk.exe",
+            "args": ["build", "--config=release", "//..."],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Bazel: Clean",
+            "type": "shell",
+            "command": "D:/Bazelisk/bazelisk.exe",
+            "args": ["clean"],
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+# Bazel output symlinks/junctions
+bazel-*
+
+# User-specific Bazel overrides
+.bazelrc.user
+
+# VSCode user-specific settings
+.vscode/settings.json
+.vscode/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# C++ build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb

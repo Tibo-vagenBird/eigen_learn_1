@@ -1,0 +1,9 @@
+module(
+    name = "mycode",
+    version = "0.1",
+)
+
+bazel_dep(name = "rules_cc", version = "0.2.17")
+
+local_deps = use_extension("//:local_deps.bzl", "local_deps")
+use_repo(local_deps, "eigen")

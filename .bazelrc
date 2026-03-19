@@ -1,0 +1,16 @@
+# Use platform-specific configs
+build --enable_platform_specific_config
+
+# C++17 standard
+build:windows --cxxopt=/std:c++17
+build:linux   --cxxopt=-std=c++17
+build:macos   --cxxopt=-std=c++17
+
+# Debug build with full debug info
+build:dbg --compilation_mode=dbg
+build:dbg --copt=-O0
+build:dbg:windows --copt=/Zi
+build:dbg:windows --linkopt=/DEBUG
+
+# Release build
+build:release --compilation_mode=opt
